@@ -99,7 +99,7 @@ const cerrarSorpresa = document.getElementById("cerrarSorpresa");
 
 // Cambia esta fecha solo para probar el calendario.
 // Ejemplo: "2026-12-15" para probar el día 15 de diciembre de 2026.
-const FECHA_PRUEBA = "2026-12-07"; 
+const FECHA_PRUEBA = null; 
 
 const sorpresas = [
     { tipo: "foto", titulo: "Un primer recuerdo", contenido: "./img/foto1.jpg" },
